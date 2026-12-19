@@ -1,6 +1,7 @@
 # Farkle-Twisted
 
 A variation of the traditional dice game Farkle with a game theory element. An optimal stopping problem explored through simulation.
+
 My goal is to develop an optimisation algorithm that determines the optimal strategy for playing a modified version of Farkle.
 
 ## Objective
